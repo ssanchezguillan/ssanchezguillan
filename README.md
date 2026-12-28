@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Sofía Sánchez Guillán · Mathematical Engineering & Artificial Intelligence · ICAI" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Sofía Sánchez Guillán · Mathematical Engineering & Artificial Intelligence · ICAI" width="100%">
 </picture>
 
 ## About
@@ -16,6 +16,8 @@ During my degree, I've worked on projects involving machine learning, data colle
 | [When and where to train AI](https://github.com/pilarperezhernandez/when-where-train-ai) | Team project (3 people): a mixed-integer optimisation model that schedules AI training jobs across four European data centres. In a simulated scenario over two weeks of 2025, it cut electricity cost by 23–28% and CO2 by 30–34% compared with launching each job on arrival, with no late jobs. | Python, Pyomo, HiGHS |
 | [AirMath](https://github.com/adrianalorenzo/proyecto_vision_calculadora) | Team project (3 people): a real-time calculator you write on by moving your finger in front of the webcam, unlocked by showing a sequence of cards. Hand tracking with a Kalman filter and SVM digit recognition. | Python, OpenCV, MediaPipe |
 | [Convex hull](https://github.com/pilarperezhernandez/convex-hull-sagemath) ([live demo](https://pilarperezhernandez.github.io/convex-hull-sagemath/)) | Team project (3 people): an interactive website that runs two convex hull algorithms step by step. I implemented the incremental algorithm, O(n log n). | SageMath |
+| [proyecto-Machine-Learning](https://github.com/ssanchezguillan/proyecto-Machine-Learning) | Final machine learning project on student performance data: multiclass classification (weighted F1 0.74), regression (R² 0.79) and clustering, with care to avoid data leakage. | Python, scikit-learn, pandas |
+| [proyecto-final-bases-de-datos](https://github.com/ssanchezguillan/proyecto-final-bases-de-datos) | Final databases project built around a graph database (Neo4j), with a recommender system and interactive visualisation. | Python, Neo4j |
 
 ## Tools
 
@@ -34,4 +36,4 @@ Spanish and Galician (native) · English (C1/C2, TOEFL iBT 110/120) · French (B
 
 ## Contact
 
-[Email](mailto:ssanchezguillan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sofía-sánchez-guillán-77a977410/)
+[ssanchezguillan@gmail.com](mailto:ssanchezguillan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/sofía-sánchez-guillán-77a977410/)
